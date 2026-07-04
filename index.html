@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pengajuan Layanan</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>📄 Sistem Pengajuan Layanan</h1>
+        <p class="subtitle">Silahkan isi formulir pengajuan layanan ini</p>
+
+        <form id="formPengajuan">
+
+            <label>Nama</label>
+            <input type="text" id="nama" required>
+
+            <label>NIM</label>
+            <input type="text" id="nim" required>
+
+            <label for="layanan">Jenis Layanan</label>
+
+            <select id="layanan" required>
+                <option value="" selected disabled>--- Pilih Jenis Layanan ---</option>
+                <option value="Surat Aktif Kuliah">Surat Aktif Kuliah</option>
+                <option value="Legalisir Ijazah">Legalisir Ijazah</option>
+                <option value="Transkip Nilai">Transkip Nilai</option>
+                <option value="Surat Rekomendasi">Surat Rekomendasi</option>
+            </select>
+
+            <label>Keterangan</label>
+
+            <textarea id="keterangan"></textarea>
+
+            <button type="submit">📨 Kirim Pengajuan</button>
+        </form>
+
+        <a href="data.html" class="btn">📋 Lihat Data Pengajuan</a>
+    </div>
+    
+<script src="script.js"></script> 
+</body>
+</html>
